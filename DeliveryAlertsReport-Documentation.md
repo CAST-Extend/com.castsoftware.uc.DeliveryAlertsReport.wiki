@@ -1,6 +1,6 @@
 # 1. Description
 
-The Extension should be useful in the following situations:
+This Extension should be useful in the following situations:
 * The source code provided is incomplete or requests the installation of thirdy party frameworks or libraries;
 * There is a large number of applications in the delivery folder;
 * The source code is extracted from repositories (TFS, SVN,...) that have been populated from external suppliers;
@@ -35,6 +35,13 @@ Usage: DeliveryAlertsReport-CLI.exe \<DeliveryFolder\> \<ExcelReportPath\> \<Log
 
 The output produced is an Excel report:
 
+![](https://github.com/CAST-Extend/com.castsoftware.uc.DeliveryAlertsReport/blob/master/Report.PNG?raw=true)
+
+For each alert raised by DMT for each application in the Delivery folder in the latest version delivered, here is provided:
+* Name of the application 
+* Date of the latest version
+* Path of the project that references the missing file
+* Name or Path of the missing file referenced by the project (for DLLs or Jars is provided the name of the library, for missing source files is provided even the path where the file is expected)
 
 ## 1.3 Version
 
@@ -43,4 +50,30 @@ The table below indicates the current version of the Extension and history of ve
 * Version: 1.0.0
 * Date: 4/05/2017
 * Key Notes: First official release.
+
+# 2. CAST AIP Compatibility
+
+The following table gives the list of CAST AIP configurations where the Extension has been implemented:
+
+* CAST AIP Release:
+* Has previously worked:
+* In Version of Extension:
+
+# 3. Prerequisites & Installation
+
+## 3.1 Prerequisites
+
+The following table gives the complete list of technical prerequisites to be met before installing the Extension:
+
+An installation of any compatible release of CAST AIP (see table above)
+Mention more, if any
+
+## 3.2 Installation Instructions
+
+Please indicate here the technical steps to install the Extension.
+
+We should avoid linking by default to CAST Standard documentation.
+
+Installation steps should be as precise a possible: documentation can include an anonymized example with screen capture on installation steps
+
 
