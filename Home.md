@@ -55,9 +55,9 @@ The table below indicates the current version of the Extension and history of ve
 
 The following table gives the list of CAST AIP configurations where the Extension has been implemented:
 
-* CAST AIP Release:
-* Has previously worked:
-* In Version of Extension:
+* CAST AIP 8.0.x
+* CAST AIP 8.1.x
+* CAST AIP 8.2.x
 
 # 3. Prerequisites & Installation
 
@@ -65,15 +65,10 @@ The following table gives the list of CAST AIP configurations where the Extensio
 
 The following table gives the complete list of technical prerequisites to be met before installing the Extension:
 
-An installation of any compatible release of CAST AIP (see table above)
-Mention more, if any
+* An installation of any compatible release of CAST AIP (see table above)
+* MS .Net Framework v.4.5.2
 
 ## 3.2 Installation Instructions
 
-Please indicate here the technical steps to install the Extension.
-
-We should avoid linking by default to CAST Standard documentation.
-
-Installation steps should be as precise a possible: documentation can include an anonymized example with screen capture on installation steps
-
+The extension is ready after downloading it in the download folder, without need of any installation.
 
