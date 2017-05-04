@@ -7,10 +7,18 @@ The Extension should be useful in the following situations:
 * There is the need to analyze with CAST AIP the source code provided in the delivery folder;
 * There is the need to compile and/or deploy the applications in the delivery folder.
 
+## 1.1 How to use it
+
 The Extension is an executable program provided with two interfaces: Windows Forms and Command Line.
 
+The Windows Forms Tool can be lauched from the executable file DeliveryAlertsReport.exe and looks like this:
 
-## 1.1 Version
+![](https://github.com/CAST-Extend/com.castsoftware.uc.DeliveryAlertsReport/blob/master/Form.png?raw=true)
+
+The "CAST AIP Delivery Folder" parameter must point to the root of the CAST AIP Delivery Folder:
+
+
+## 1.2 Version
 
 The table below indicates the current version of the Extension and history of versions.
 
