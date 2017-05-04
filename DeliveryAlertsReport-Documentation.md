@@ -17,6 +17,16 @@ The Windows Forms Tool can be lauched from the executable file DeliveryAlertsRep
 
 The "CAST AIP Delivery Folder" parameter must point to the root of the CAST AIP Delivery Folder:
 
+![](https://github.com/CAST-Extend/com.castsoftware.uc.DeliveryAlertsReport/blob/master/Form2.png?raw=true)
+
+With the "Report Path" parameter It is possible to select the output path for the Excel Report produced by the tool (*.xlsx)
+
+The creation of the report will start after pushing the "Generate Report" button.
+There will be displayed a log in the "Log" box for all the operations until the completion of the report.
+
+There is also the possibility to use the Command Line interface (i.e. for automation):
+
+Usage: DeliveryAlertsReport-CLI.exe <DeliveryFolder> <ExcelReportPath> <LogFilePath>
 
 ## 1.2 Version
 
